@@ -41,4 +41,26 @@ Last modified date : Apr 11, 2022
 5. pr → merge
 6. git checkout master
 7. git pull 
-8. git branch -D {Name of Branch }
+8. git branch -D {Name of Branch}
+
+# Gijol Frontend
+
+### Project Info
+
+- React<Typescript>
+- eslint(es6) → airbnb
+
+### Project Structure
+
+- src
+    - assets (img)
+    - components (page에 들어가는 요소들)
+    - pages
+    - common (Footer,Header)
+
+root 경로 : src
+
+```tsx
+//components에 있는 example.tsx
+import Example from 'components/example';
+```
