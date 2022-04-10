@@ -1,4 +1,7 @@
 # GDG
+***Gijol Development Guide - FrontEnd***
+
+***지졸 개발 가이드***
 
 Last modified date : Apr 11, 2022
 
