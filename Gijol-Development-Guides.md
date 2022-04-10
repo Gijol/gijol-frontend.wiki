@@ -26,3 +26,16 @@ Last modified date : Apr 11, 2022
 5. 제목은 명령문으로 사용하며 과거형을 사용하지 않는다
 6. 본문의 각 행은 72글자 내로 제한
 7. 어떻게 보다는 무엇과 왜를 설명한다
+
+# Developing Process
+
+### Git Process
+
+1. g**it pull master branch**
+2. git checkout -b {Name of Branch}
+3. Coding ...
+4. git push
+5. pr → merge
+6. git checkout master
+7. git pull 
+8. git branch -D {Name of Branch }
