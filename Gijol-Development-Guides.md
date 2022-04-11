@@ -64,3 +64,8 @@ root 경로 : src
 //components에 있는 example.tsx
 import Example from 'components/example';
 ```
+
+- How to deploy
+```tsx
+// npm run deploy
+```
